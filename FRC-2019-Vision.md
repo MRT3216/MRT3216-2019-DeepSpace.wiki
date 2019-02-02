@@ -1,6 +1,7 @@
 # Tuning For Reflective Tape
 
 Our vision was adapted from FRC Team 3997's Chicken Vision Code (https://github.com/team3997/ChickenVision).
+<br>
 To tune vision, use GRIP (http://wpiroboticsprojects.github.io/GRIP/#/).
 
 Use HSV Values as well. If you want a good preset, use the picture below.
