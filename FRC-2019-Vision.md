@@ -13,6 +13,7 @@ To tune vision, use GRIP (http://wpiroboticsprojects.github.io/GRIP/#/).
 
 # Tuning For Reflective Tape
 <br>
+
 ## Using GRIP
 
 ### Finding an IP
