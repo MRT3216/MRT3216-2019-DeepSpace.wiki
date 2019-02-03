@@ -99,6 +99,23 @@ Go to the IP of the raspberry pi in a web browser (If you lost it, refer back to
 <br>
 After that, open the FRC Shuffleboard that you downloaded in the requirements section (https://github.com/MRT3216/MRT3216-2019-DeepSpace/wiki/FRC-2019-Vision#requirements).
 
+Then open the left tab under where it says Configuration (top left corner) (it also should have a close application X to the left of configuration). Drag the arrows to the right (respective distance) (image below).
+<br>
+![arrow to pull tab open](https://github.com/MRT3216/MRT3216-2019-DeepSpace/blob/master/Vision/example_photos/arrows.PNG)
+<br>
+
+To view the camera stream, click on the CameraServer dropdown (picture below).
+<br>
+![CameraServer tab](https://github.com/MRT3216/MRT3216-2019-DeepSpace/blob/master/Vision/example_photos/shuffboardCameraServer.PNG)
+<br>
+
+To view Network Tables, Click the Network Tables tab and under ChickenVision dropdown are the values being outputted by the Chicken Vision Python program (picture below).
+<br>
+![Network Tables Dropdown](https://github.com/MRT3216/MRT3216-2019-DeepSpace/blob/master/Vision/example_photos/shuffboardNetworkTables.PNG)
+<br>
+
+
+
 
 
 
