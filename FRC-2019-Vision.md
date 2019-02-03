@@ -20,7 +20,7 @@ To tune vision, use GRIP (http://wpiroboticsprojects.github.io/GRIP/#/).
 Once GRIP is downloaded, open it. Afterwards, click sources and click IP Camera. To find the IP of the raspberry pi, use a network scanner such as FING for android (https://play.google.com/store/apps/details?id=com.overlook.android.fing&hl=en_US). Once you have found the IP, put that in the box. Sometimes, the host name works, making it so that you can use frcvision.local/ rather than the IP.
 
 ### Configuring GRIP
-From the operation palate (The right side of GRIP) (picture below) <br> ![GRIP palate](https://github.com/MRT3216/MRT3216-2019-DeepSpace/blob/master/Vision/example_photos/palate.PNG)<br> drag the according image processing functions tho the area below (ex. Blur, Filter Lines). Put the functions in order of the picture below.
+From the operation palate (The right side of GRIP) (picture below) <br> ![GRIP palate](https://github.com/MRT3216/MRT3216-2019-DeepSpace/blob/master/Vision/example_photos/palate.PNG) <br> Drag the according image processing functions tho the area below (ex. Blur, Filter Lines). Put the functions in order of the picture below. To connect different functions, click and drag one of the small empty circles <br> ![Draggable Dot](https://github.com/MRT3216/MRT3216-2019-DeepSpace/blob/master/Vision/example_photos/emptyDrag.PNG) <br> And drag it to another function.
 
 ![GRIP image demo picture](https://github.com/MRT3216/MRT3216-2019-DeepSpace/blob/master/Vision/example_photos/GRIP.PNG?raw=true)
 
