@@ -37,7 +37,7 @@ And drag it to another function, it should look like this (MAKE SURE THAT YOU DO
 After You have set up all of the functions, it's time to apply them. Simply drag the knobs of the values (ex. H, S, and V) according to the picture below
 ![GRIP image demo picture](https://github.com/MRT3216/MRT3216-2019-DeepSpace/blob/master/Vision/example_photos/GRIP.PNG?raw=true)
 <br>
-Finally, Click the eye icon (picture below) to show the functions being applied
+Finally, Click the eye icon (on all the functions) (picture below) to show the functions being applied
 <br>
 ![eye icon from GRIP](https://github.com/MRT3216/MRT3216-2019-DeepSpace/blob/master/Vision/example_photos/eye.PNG)
 <br>
