@@ -43,6 +43,13 @@ Finally, Click the eye icon (on all the functions) (picture below) to show the f
 ![eye icon from GRIP](https://github.com/MRT3216/MRT3216-2019-DeepSpace/blob/master/Vision/example_photos/eye.PNG)
 <br>
 
+## What HSV stands for
+H = Hue
+<br>
+S = Saturation
+<br>
+V = Variable/Brightness
+
 ## Changing Chicken to Detect Vision Tape
 When you are done setting the values from the steps above, click the tools tab in GRIP and click export code. Change the language to Python and set the Pipeline class name to GripPipeline. Then set a save location that you can access later. Lastly, change the Module Name to whatever you want. It should look like this.
 <br>
@@ -58,10 +65,27 @@ In the Chicken Vision code, you have to change the HSV Values. Below is where yo
 <br>
 ![chicken vision HSV Values](https://github.com/MRT3216/MRT3216-2019-DeepSpace/blob/master/Vision/example_photos/HSVChicken.PNG)
 <br>
-To change those values, you need the GRIP file's HSV Values. Below is where you get that. (Line ) 
+To change those values, you need the GRIP file's HSV Values. Below is where you get that. (Lines 21, 22 and 23) 
 <br>
 ![GRIP HSV Values](https://github.com/MRT3216/MRT3216-2019-DeepSpace/blob/master/Vision/example_photos/HSVGRIP.PNG)
 
+GRIP and Chicken Vision set HSV differently. For GRIP, it's an array. Ex. hue = [low_value, high_value]. For Chicken Vision it's different. Ex. 
+<br>
+lower_green = np.array([low_hue_value])
+<br>
+upper_green = np.array([high_hue_value])
+<br>
+So in more complicated terms, it goes like this for Chicken Vision.
+<br>
+lower_green = np.array([low_GRIP_hue, low_GRIP_saturation, low_GRIP_value])
+<br>
+upper_green = np.array([high_GRIP_hue, high_GRIP_saturation, high_GRIP_value])
+<br>
+
+Once you are done with that, if you had a different blur that isn't 1 (MUST BE ODD!), change it on line 172.
+<br>
+![Blur Set](https://github.com/MRT3216/MRT3216-2019-DeepSpace/blob/master/Vision/example_photos/blur.PNG)
+<br>
 # The Raspberry Pi Image
 
 ## Configuring the raspberry pi
