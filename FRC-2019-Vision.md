@@ -9,6 +9,7 @@ To tune vision, use GRIP (http://wpiroboticsprojects.github.io/GRIP/#/).
 * (Optional) USB WiFi Adapter for Raspberry Pi or use Ethernet.
 * Camera mounted in horizontal center of robot. Code can be updated to support offsets, but I currently do not know how to do that
 * For Windows: Download NI Driver Station (http://www.ni.com/download/labview-for-frc-18.0/7841/en/)
+* Chicken Vision Code (https://github.com/MRT3216/MRT3216-2019-DeepSpace/blob/master/Vision/ChickenVision.py)
 
 # Tuning For Reflective Tape
 
