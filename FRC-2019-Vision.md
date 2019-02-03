@@ -10,6 +10,7 @@ To tune vision, use GRIP (http://wpiroboticsprojects.github.io/GRIP/#/).
 * Camera mounted in horizontal center of robot. Code can be updated to support offsets, but I currently do not know how to do that
 * For Windows: Download NI Driver Station (http://www.ni.com/download/labview-for-frc-18.0/7841/en/)
 * Chicken Vision Code (https://github.com/MRT3216/MRT3216-2019-DeepSpace/blob/master/Vision/ChickenVision.py)
+* FRC Update Suite (http://download.ni.com/support/softlib/first/frc/FileAttachments/FRCUpdateSuite_2019.1.0.zip) (extract and install)
 
 # Tuning For Reflective Tape
 <br>
@@ -86,9 +87,17 @@ Once you are done with that, if you had a different blur that isn't 1 (MUST BE O
 <br>
 ![Blur Set](https://github.com/MRT3216/MRT3216-2019-DeepSpace/blob/master/Vision/example_photos/blur.PNG)
 <br>
+
+The next thing to do is upload it to the Raspberry Pi.
 # The Raspberry Pi Image
 
 ## Configuring the raspberry pi
+
+Go to the IP of the raspberry pi in a web browser (If you lost it, refer back to https://github.com/MRT3216/MRT3216-2019-DeepSpace/wiki/FRC-2019-Vision#finding-an-ip). After that, follow the picture below.
+<br>
+![Upload the code](https://github.com/MRT3216/MRT3216-2019-DeepSpace/blob/master/Vision/example_photos/OpenChicken.PNG)
+<br>
+After that, open the FRC Shuffleboard that you downloaded in the requirements section (https://github.com/MRT3216/MRT3216-2019-DeepSpace/wiki/FRC-2019-Vision#requirements).
 
 
 
