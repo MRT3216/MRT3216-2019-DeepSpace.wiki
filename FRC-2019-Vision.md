@@ -1,15 +1,25 @@
-# Tuning For Reflective Tape
-
 Our vision was adapted from FRC Team 3997's Chicken Vision Code (https://github.com/team3997/ChickenVision).
 <br>
 To tune vision, use GRIP (http://wpiroboticsprojects.github.io/GRIP/#/).
 
-# Using GRIP
-Once GRIP is Downloaded, open it. Then from the operation palate (The right side of GRIP), drag the according image processing functions tho the area below (ex. Blur, Filter Lines). Put the functions in order of the picture below.
+# Requirements
+* Raspberry Pi running WPILib image (https://github.com/wpilibsuite/FRCVision-pi-gen/releases)
+* Bright, small (60mm), green LED Ring to surround camera (You can use different colors, but must change HSV Threshold)
+* Microsoft Lifecam HD 3000
+* (Optional) USB WiFi Adapter for Raspberry Pi or use Ethernet.
+* Camera mounted in horizontal center of robot. Code can be updated to support offsets, but I currently do not know how to do that
+* For Windows: Download NI Driver Station (http://www.ni.com/download/labview-for-frc-18.0/7841/en/)
+
+# Tuning For Reflective Tape
+
+## Using GRIP
+Once GRIP is downloaded, open it. Afterwards, click sources and click IP Camera. To find the IP of the raspberry pi, use a network scanner such as FING for android (https://play.google.com/store/apps/details?id=com.overlook.android.fing&hl=en_US). Once you have found the IP, put that in the box. Sometimes, the host name works, making it so that you can use frcvision.local/ rather than the IP.
+
+Then from the operation palate (The right side of GRIP), drag the according image processing functions tho the area below (ex. Blur, Filter Lines). Put the functions in order of the picture below.
 
 ![GRIP image demo picture](https://github.com/MRT3216/MRT3216-2019-DeepSpace/blob/master/Vision/example_photos/GRIP.PNG?raw=true)
 
-# Changing Chicken to Detect Vision Tape
+## Changing Chicken to Detect Vision Tape
 When you are done setting the values from the picture above, click the tools tab in GRIP and click export code. Change the language to Python and set the Pipeline class name to GripPipeline. Then set a save location that you can access later. Lastly, change the Module Name to whatever you want.
 
 
