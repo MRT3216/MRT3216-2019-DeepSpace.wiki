@@ -34,7 +34,8 @@ And drag it to another function, it should look like this (MAKE SURE THAT YOU DO
 <br>
 ![GRIP image demo picture](https://github.com/MRT3216/MRT3216-2019-DeepSpace/blob/master/Vision/example_photos/GRIP.PNG?raw=true)
 
-After You have set up all of the functions, it's time to apply them. Simply drag the knobs of the values (ex. H, S, and V) according to the picture below. You can change them if needed. You also may need to change the raspberry pi's settings. (
+After You have set up all of the functions, it's time to apply them. Simply drag the knobs of the values (ex. H, S, and V) according to the picture below. You can change them if needed if the example doesn't work. You also may need to change the raspberry pi's settings (https://github.com/MRT3216/MRT3216-2019-DeepSpace/wiki/FRC-2019-Vision#configuring-the-raspberry-pi).
+<br>
 ![GRIP image demo picture](https://github.com/MRT3216/MRT3216-2019-DeepSpace/blob/master/Vision/example_photos/GRIP.PNG?raw=true)
 <br>
 Finally, Click the eye icon (on all the functions) (picture below) to show the functions being applied
@@ -43,10 +44,23 @@ Finally, Click the eye icon (on all the functions) (picture below) to show the f
 <br>
 
 ## Changing Chicken to Detect Vision Tape
-When you are done setting the values from the picture above, click the tools tab in GRIP and click export code. Change the language to Python and set the Pipeline class name to GripPipeline. Then set a save location that you can access later. Lastly, change the Module Name to whatever you want. It should look like this.
+When you are done setting the values from the steps above, click the tools tab in GRIP and click export code. Change the language to Python and set the Pipeline class name to GripPipeline. Then set a save location that you can access later. Lastly, change the Module Name to whatever you want. It should look like this.
 <br>
 ![Export Code](https://github.com/MRT3216/MRT3216-2019-DeepSpace/blob/master/Vision/example_photos/codeGen.PNG)
 <br>
+
+Once you've exported the code, pull up chicken vision and the GRIP python file you made side by side.
+<br>
+![Code side by side](https://github.com/MRT3216/MRT3216-2019-DeepSpace/blob/master/Vision/example_photos/codesidebyside.PNG)
+<br>
+
+In the Chicken Vision code, you have to change the HSV Values. Below is where you change it. (Line 176 and Line 177)
+<br>
+![chicken vision HSV Values](https://github.com/MRT3216/MRT3216-2019-DeepSpace/blob/master/Vision/example_photos/HSVChicken.PNG)
+<br>
+To change those values, you need the GRIP file's HSV Values. Below is where you get that. (Line ) 
+<br>
+![GRIP HSV Values](https://github.com/MRT3216/MRT3216-2019-DeepSpace/blob/master/Vision/example_photos/HSVGRIP.PNG)
 
 # The Raspberry Pi Image
 
