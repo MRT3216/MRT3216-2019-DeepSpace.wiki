@@ -12,7 +12,7 @@ To tune vision, use GRIP (http://wpiroboticsprojects.github.io/GRIP/#/).
 * Chicken Vision Code (https://github.com/MRT3216/MRT3216-2019-DeepSpace/blob/master/Vision/ChickenVision.py)
 
 # Tuning For Reflective Tape
-
+<br>
 ## Using GRIP
 Once GRIP is downloaded, open it. Afterwards, click sources and click IP Camera. To find the IP of the raspberry pi, use a network scanner such as FING for android (https://play.google.com/store/apps/details?id=com.overlook.android.fing&hl=en_US). Once you have found the IP, put that in the box. Sometimes, the host name works, making it so that you can use frcvision.local/ rather than the IP.
 
