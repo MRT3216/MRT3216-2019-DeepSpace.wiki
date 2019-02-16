@@ -1,8 +1,6 @@
-# Product Description:
+# Talon SRX Encoders
 
- 
-
-# Two new sensor types for CTRE Magnetic Encoder (absolute and relative).
+## Product Description:
 
 The CTR Magnetic Encoder is a rotary sensor that can be used to measure rotational position and velocity. The device senses the magnetic field of a diametrically polarized magnet to determine rotational position with 12 bit precision. The device provides both a Quadrature interface that may be used for relative position measurement and a Pulse Width Modulated output for absolute position measurement. The device connects directly to the Talon SRX data port and is directly supported in the Talon’s firmware.
 
@@ -20,7 +18,7 @@ Talon supports an advanced control mode called Motion Profile, that allows strea
 
 Robot API supports unit scaling so sensor position/velocity and Closed-loop target position and velocity can be expressed in rotations and RPM. roboRIO Web-based config also will decode in rotations and RPM.
 
-# Talon Firmware:
+## Talon Firmware:
 
 ## FRC Firmware That is Available:
 
@@ -38,34 +36,12 @@ Talon SRX Firmware 4.11 CRF - FRC2019
 * [Software Examples](https://github.com/CrossTheRoadElec/Phoenix-Examples-Languages)
 * API Docs: [C++](http://www.ctr-electronics.com/downloads/api/cpp/html/index.html) / [Java](http://www.ctr-electronics.com/downloads/api/java/html/index.html)
 
- 
-
- 
-
- 
-
- 
-
- 
-
-Github:
-
-             
-
-              https://github.com/CrossTheRoadElec
+## Github Example:
 
 https://github.com/CentrevilleRobotics/Steamworks
 
- 
-
-Helpful Links:
+## Helpful Links:
 
 https://www.chiefdelphi.com/t/how-do-i-program-can-for-talon-srx-in-java/148910
 
 https://www.chiefdelphi.com/t/how-to-program-talon-srx-encoders/150277
-
- 
-
-File:
-
-              Example code to demonstrate how to program the encoders.
